@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shekel Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+  <div class="h-screen bg-cover bg-center flex items-center justify-end px-10"
+       style="background-image: url('asset/TASK\ SD7.png');">
+
+    <!-- Form Container -->
+    <div class="bg-black bg-opacity-70 p-8 rounded-lg shadow-md w-80 text-white space-y-4">
+      <h2 class="text-xl font-bold text-center text-white">Enter Details</h2>
+
+      <!-- Gender Select -->
+      <div>
+        <label for="gender" class="block text-sm text-gray-200 mb-1">Gender</label>
+        <select id="gender" name="gender"
+          class="w-full px-2 py-2 bg-gray-800 text-white border rounded-md hover:ring-2 hover:ring-yellow-400">
+          <option value="">Gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+      </div>
+
+      <!-- Exact Age Input -->
+      <div>
+        <label for="age" class="block text-sm text-gray-200 mb-1">Age</label>
+        <input type="number" id="age" name="age"
+          class="w-full px-2 py-2 bg-gray-800 text-white border rounded-md hover:ring-2 hover:ring-yellow-400"
+          placeholder="Type Age" min="0" />
+      </div>
+
+      <!-- Submit Button -->
+      <div>
+        <button onclick="calculateShekel()" class="w-full bg-gray-700 text-white py-2 rounded-md hover:bg-gray-900 transition">
+          Submit
+        </button>
+      </div>
+
+      <!-- Result Display -->
+      <div id="result" class="text-center font-semibold text-yellow-300"></div>
+    </div>
+  </div>
+      <!--JavaScript Src-->
+      <script src="leviticus.js"></script>
+      
+</body>
+</html>       
